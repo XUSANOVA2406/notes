@@ -1,0 +1,6 @@
+let tasks =[]
+tasks.push({
+    "text":"Read JavaScript book",
+    "category": "study",
+    "important": true
+})
